@@ -1,0 +1,27 @@
+<resources>
+    <string name="app_name">Painel LaraX</string>
+    <string name="panel_title_prefix">Painel</string>
+    <string name="panel_title_brand">LaraX</string>
+    <string name="panel_version">V1.0</string>
+    <string name="action_aimbot">AimBot</string>
+    <string name="action_esp">ESP</string>
+    <string name="action_line">Line</string>
+    <string name="action_box">Box</string>
+    <string name="action_distance">Distance</string>
+    <string name="status_connected">Conectado:</string>
+    <string name="status_game">Free Fire</string>
+    <string name="cd_lx_logo">Logo LaraX</string>
+    <string name="cd_larax_artwork">Arte Painel LaraX</string>
+    <string name="cd_ff_logo">Logo Free Fire</string>
+    <string name="cd_signal_bars">Indicador de status visual</string>
+    <string name="cd_minimize">Minimizar painel</string>
+    <string name="cd_close">Fechar painel</string>
+    <string name="cd_restore">Restaurar painel LaraX</string>
+    <string name="reopen_panel">Abrir Painel</string>
+    <string name="minimized_label">LaraX</string>
+    <string name="active_badge">ATIVADO</string>
+    <string name="inactive_badge">DESATIVADO</string>
+    <string name="info_dialog_title">Modo Interface</string>
+    <string name="info_dialog_body">Este aplicativo reproduz visualmente o layout do Painel LaraX V1.0. Os botões e o indicador de status são apenas controles de demonstração da interface.</string>
+    <string name="info_dialog_ok">OK</string>
+</resources>

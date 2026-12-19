@@ -1,0 +1,6 @@
+{
+  "name": "Painel LaraX",
+  "description": "Interface visual interativa do Painel LaraX V1.0 com estética monocromática metálica e tema escuro.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
